@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyBolt - Teacher Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <nav class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <h2 data-lang="app-name">StudyBolt</h2>
+            </div>
+            <div class="sidebar-scroll">
+                <ul class="sidebar-menu" id="sidebar-menu">
+                    <li><a href="#" data-section="dashboard" data-lang="nav-dashboard">Dashboard</a></li>
+                    <li><a href="#" data-section="classes" data-lang="nav-classes">My Classes</a></li>
+                    <li><a href="#" data-section="students" data-lang="nav-students">Students</a></li>
+                    <li><a href="#" data-section="assignments" data-lang="nav-assignments">Assignments</a></li>
+                    <li><a href="#" data-section="exams" data-lang="nav-exams">Exams</a></li>
+                    <li><a href="#" data-section="articles" data-lang="nav-articles">Articles & Uploads</a></li>
+                    <li><a href="#" data-section="messages" data-lang="nav-messages">Messages</a></li>
+                    <li><a href="#" data-section="analytics" data-lang="nav-analytics">Analytics</a></li>
+                    <li><a href="#" data-section="settings" data-lang="nav-settings">Settings</a></li>
+                    <li><a href="#" data-section="help" data-lang="nav-help">Help / Support</a></li>
+                </ul>
+                <label for="scroll-slider" style="display: none;">Scroll Slider</label>
+                <input type="range" id="scroll-slider" orient="vertical" min="0" max="100" value="0" aria-label="Scroll Sidebar">
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Top Navigation -->
+            <header class="top-nav">
+                <div class="top-nav-left">
+                    <button class="sidebar-toggle-mobile" id="sidebar-toggle-mobile">☰</button>
+                    <button class="sidebar-toggle-desktop" id="sidebar-toggle-desktop">☰</button>
+                    <h1 data-lang="page-title-dashboard">Dashboard</h1>
+                </div>
+                <div class="top-nav-right">
+                    <button class="icon-btn" data-lang="notifications">🔔</button>
+                    <button class="icon-btn" data-lang="messages">💬</button>
+                    <button class="icon-btn" data-lang="profile">👤</button>
+                    <button class="icon-btn" data-lang="settings">⚙️</button>
+                    <label for="language-select" style="display: none;">Language Select</label>
+                    <select id="language-select" aria-label="Select Language">
+                        <option value="en">English</option>
+                        <option value="fr">French</option>
+                        <option value="es">Spanish</option>
+                        <option value="zh">Chinese</option>
+                        <option value="ar">Arabic</option>
+                        <option value="hi">Hindi</option>
+                        <option value="yo">Yoruba</option>
+                        <option value="ig">Igbo</option>
+                        <option value="ha">Hausa</option>
+                    </select>
+                    <button id="dark-mode-toggle">🌙</button>
+                </div>
+            </header>
+
+            <!-- Content Sections -->
+            <main class="content" id="content">
+                <!-- Dashboard Section -->
+                <section id="dashboard" class="section active">
+                    <h2 data-lang="dashboard-title">Teacher Home</h2>
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <h3 data-lang="students">Students</h3>
+                            <p>150</p>
+                            <span>Total enrolled students across all classes.</span>
+                        </div>
+                        <div class="stat-card">
+                            <h3 data-lang="classes">Classes</h3>
+                            <p>5</p>
+                            <span>Active classes you are teaching this semester.</span>
+                        </div>
+                        <div class="stat-card">
+                            <h3 data-lang="assignments">Assignments</h3>
+                            <p>20</p>
+                            <span>Assignments created and pending submissions.</span>
+                        </div>
+                        <div class="stat-card">
+                            <h3 data-lang="attendance">Attendance</h3>
+                            <p>95%</p>
+                            <span>Average attendance rate for your classes.</span>
+                        </div>
+                    </div>
+                    <div class="upcoming-lessons">
+                        <h3 data-lang="upcoming-lessons">Upcoming Lessons</h3>
+                        <ul>
+                            <li data-lang="lesson1">Math - Algebra Basics (Tomorrow, 10 AM)</li>
+                            <li data-lang="lesson2">Science - Physics Fundamentals (Friday, 2 PM)</li>
+                            <li data-lang="lesson3">English - Literature Review (Next Week, Monday)</li>
+                        </ul>
+                    </div>
+                    <div class="recent-assignments">
+                        <h3 data-lang="recent-assignments">Recent Submitted Assignments</h3>
+                        <ul>
+                            <li data-lang="assignment1">Essay on History - Submitted by 45 students</li>
+                            <li data-lang="assignment2">Math Homework - Submitted by 38 students</li>
+                            <li data-lang="assignment3">Science Project - Submitted by 50 students</li>
+                        </ul>
+                    </div>
+                    <div class="notifications">
+                        <h3 data-lang="notifications">Notifications & Announcements</h3>
+                        <p data-lang="notification1">New student enrolled in Class 1A.</p>
+                        <p data-lang="notification2">Assignment deadline reminder for Math Homework.</p>
+                        <p data-lang="notification3">Parent-teacher meeting scheduled for next week.</p>
+                    </div>
+                </section>
+
+                <!-- Classes Section -->
+                <section id="classes" class="section">
+                    <h2 data-lang="classes-title">Class Management</h2>
+                    <button data-lang="create-class">Create Class</button>
+                    <div class="class-list">
+                        <div class="class-card">
+                            <h4 data-lang="class1">Class 1A</h4>
+                            <p data-lang="students-count">30 students</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Students Section -->
+                <section id="students" class="section">
+                    <h2 data-lang="students-title">Students</h2>
+                    <div class="student-list">
+                        <div class="student-card">
+                            <h4>John Doe</h4>
+                            <p data-lang="performance">Performance: Good</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Assignments Section -->
+                <section id="assignments" class="section">
+                    <h2 data-lang="assignments-title">Assignments</h2>
+                    <button id="create-assignment-btn" data-lang="create-assignment">Create Assignment</button>
+                    <div class="assignment-list" id="assignment-list">
+                        <div class="assignment-card">
+                            <h4 data-lang="assignment1">Math Homework</h4>
+                            <p data-lang="due-date">Due: Tomorrow</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Create Assignment Modal -->
+                <div id="create-assignment-modal" class="modal">
+                    <div class="modal-content">
+                        <span class="close" id="close-assignment-modal">&times;</span>
+                        <h3>Create New Assignment</h3>
+                        <form id="assignment-form">
+                            <label for="assignment-title">Title:</label>
+                            <input type="text" id="assignment-title" required>
+                            <label for="assignment-description">Description:</label>
+                            <textarea id="assignment-description" required></textarea>
+                            <label for="assignment-due-date">Due Date:</label>
+                            <input type="date" id="assignment-due-date" required>
+                            <button type="submit">Save Assignment</button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Exams Section -->
+                <section id="exams" class="section">
+                    <h2 data-lang="exams-title">Exams</h2>
+                    <button id="create-exam-btn" data-lang="create-exam">Create Exam</button>
+                    <div class="exam-list" id="exam-list">
+                        <div class="exam-card">
+                            <h4 data-lang="exam1">Midterm Exam</h4>
+                            <p data-lang="subject">Subject: Science</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Create Exam Modal -->
+                <div id="create-exam-modal" class="modal">
+                    <div class="modal-content">
+                        <span class="close" id="close-exam-modal">&times;</span>
+                        <h3>Create New Exam</h3>
+                        <form id="exam-form">
+                            <label for="exam-title">Title:</label>
+                            <input type="text" id="exam-title" required>
+                            <label for="exam-subject">Subject:</label>
+                            <input type="text" id="exam-subject" required>
+                            <label for="exam-date">Exam Date:</label>
+                            <input type="date" id="exam-date" required>
+                            <label for="exam-duration">Duration (minutes):</label>
+                            <input type="number" id="exam-duration" required>
+                            <button type="submit">Save Exam</button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Articles Section -->
+                <section id="articles" class="section">
+                    <h2 data-lang="articles-title">Articles & Uploads</h2>
+                    <button data-lang="write-article">Write Article</button>
+                    <div class="article-list">
+                        <div class="article-card">
+                            <h4 data-lang="article1">Introduction to AI</h4>
+                            <p data-lang="status">Status: Published</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Messages Section -->
+                <section id="messages" class="section">
+                    <h2 data-lang="messages-title">Messages</h2>
+                    <button data-lang="send-message">Send Message</button>
+                    <div class="message-list">
+                        <div class="message-card">
+                            <p data-lang="message1">Hello, how are you?</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Analytics Section -->
+                <section id="analytics" class="section">
+                    <h2 data-lang="analytics-title">Student Analytics</h2>
+                    <canvas id="performance-chart" width="400" height="200"></canvas>
+                </section>
+
+                <!-- Settings Section -->
+                <section id="settings" class="section">
+                    <h2 data-lang="settings-title">Profile & Settings</h2>
+                    <form>
+                        <label for="settings-language" data-lang="language">Language:</label>
+                        <select id="settings-language" aria-label="Select Language in Settings">
+                            <option value="en">English</option>
+                            <option value="fr">French</option>
+                            <option value="es">Spanish</option>
+                            <option value="zh">Chinese</option>
+                            <option value="ar">Arabic</option>
+                            <option value="hi">Hindi</option>
+                            <option value="yo">Yoruba</option>
+                            <option value="ig">Igbo</option>
+                            <option value="ha">Hausa</option>
+                        </select>
+                        <label for="notifications-toggle" data-lang="notifications">Notifications:</label>
+                        <input type="checkbox" id="notifications-toggle" aria-label="Enable Notifications">
+                        <label for="password-input" data-lang="password">Change Password:</label>
+                        <input type="password" id="password-input" placeholder="New Password" aria-label="Enter New Password">
+                        <button type="submit" data-lang="save">Save</button>
+                    </form>
+                </section>
+
+                <!-- Help Section -->
+                <section id="help" class="section">
+                    <h2 data-lang="help-title">Help / Support</h2>
+                    <p data-lang="help-text">Contact support for assistance.</p>
+                </section>
+            </main>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
